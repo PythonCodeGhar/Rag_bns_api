@@ -1,0 +1,21 @@
+# LangChain core and integrations
+langchain-core
+langchain-community
+langchain-classic
+langchain-text-splitters
+langchain-huggingface
+langchain-groq
+langchain-cohere
+
+# PDF loading and vector search
+pymupdf
+faiss-cpu
+sentence-transformers
+rank-bm25
+
+# Utilities
+joblib
+
+# API server
+fastapi
+uvicorn
